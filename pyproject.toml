@@ -78,5 +78,10 @@ indent-style = "space"
 python_version = "3.11"
 strict = true
 
+[[tool.mypy.overrides]]
+module = ["torch", "sentence_transformers", "mlx", "mlx.*", "mlx_lm", "mlx_lm.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

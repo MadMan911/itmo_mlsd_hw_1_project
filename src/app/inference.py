@@ -124,10 +124,6 @@ class NeuralBackend:
         return value
 
     def infer(self, question: str, control: Control) -> AskResponse:
-        import mlx.core as mx
-        from mlx_lm import stream_generate
-        from mlx_lm.sample_utils import make_sampler
-
         control.check()
         reason = route(question)
         base = AskResponse(
@@ -138,6 +134,12 @@ class NeuralBackend:
             profile=self.profile,
         )
         if reason:
+            return base
+        # A character limit alone cannot bound the tokens of arbitrary Unicode text.
+        # Check the question-only prompt before encoder/LLM work. The measured
+        # Russian load probes all fit this budget; the model/prompt stay unchanged.
+        if len(self.tokenizer.encode(self.prompt(question, []))) > 3072:
+            base.reason = "input_token_budget_exceeded"
             return base
         timing = {}
         start = time.monotonic()
@@ -161,6 +163,10 @@ class NeuralBackend:
         start = time.monotonic()
         answer = ""
         last: Any = None
+        import mlx.core as mx
+        from mlx_lm import stream_generate
+        from mlx_lm.sample_utils import make_sampler
+
         generator = stream_generate(
             self.llm,
             self.tokenizer,

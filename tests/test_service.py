@@ -200,3 +200,45 @@ def test_route_regression_and_http_event_loop_remains_responsive() -> None:
                 assert (await pending).status_code == 200
 
     asyncio.run(scenario())
+
+
+def test_worker_exception_fails_closed_instead_of_hanging_next_request() -> None:
+    class BrokenBackend(TestBackend):
+        def infer(self, question: str, control: Control) -> AskResponse:
+            raise RuntimeError("injected worker failure")
+
+    async def scenario() -> None:
+        service = Service(Settings(Path(".")), BrokenBackend)
+        service.start()
+        await wait_ready(service)
+        try:
+            with pytest.raises(ServiceError) as first:
+                await service.submit("Новый вопрос", "1", time.monotonic())
+            assert first.value.status == 503
+            assert not service.is_ready() and service.occupied == 0
+            with pytest.raises(ServiceError) as second:
+                await service.submit("Следующий вопрос", "2", time.monotonic())
+            assert second.value.status == 503
+        finally:
+            await service.close()
+
+    asyncio.run(scenario())
+
+
+def test_unicode_token_budget_is_rejected_before_encoder_or_mlx_imports() -> None:
+    from app.inference import NeuralBackend
+
+    class HugeTokenizer:
+        def apply_chat_template(self, *args, **kwargs):
+            return "oversized-token-prompt"
+
+        def encode(self, text):
+            return [1] * 3073
+
+    backend = NeuralBackend.__new__(NeuralBackend)
+    backend.version = "bounds-test"
+    backend.profile = "full"
+    backend.tokenizer = HugeTokenizer()
+    result = backend.infer("Редкие символы", Control(time.monotonic() + 1))
+    assert result.action == "escalate" and result.reason == "input_token_budget_exceeded"
+    assert result.generated_tokens == 0 and result.draft_answer is None

@@ -7,7 +7,7 @@ install:
 lint:
 	uv run ruff check .
 	uv run ruff format --check .
-	uv run --group eda mypy src
+	uv run --group eda --group serving mypy src
 
 format:
 	uv run ruff check --fix .
@@ -46,7 +46,7 @@ hw3-plots:
 .PHONY: serve serve-full hw4-prepare hw4-load
 
 serve:
-	uv run --group eda --group ml --group serving uvicorn app.api:create_app --factory --host 127.0.0.1 --port 18740 --workers 1 --no-access-log
+	OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 uv run --group ml --group serving uvicorn app.api:create_app --factory --host 127.0.0.1 --port 18740 --workers 1 --no-access-log
 
 serve-full:
 	UNIASSIST_PROFILE=full $(MAKE) serve
@@ -56,3 +56,8 @@ hw4-prepare:
 
 hw4-load:
 	uv run --group eda --group serving python -m scripts.hw4_load --run-id $(RUN_ID)
+
+.PHONY: hw4-plots
+PLOT_RUN_ID ?= m2_full_v1
+hw4-plots:
+	uv run --group eda python -m scripts.hw4_analyze --run-id $(PLOT_RUN_ID)

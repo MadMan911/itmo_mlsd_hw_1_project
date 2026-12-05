@@ -38,8 +38,8 @@ class RequestLimits:
             message = await receive()
             if message["type"] == "http.disconnect":
                 return
-            body.extend(message.get("body", b""))
-            if len(body) > 16384:
+            chunk = message.get("body", b"")
+            if len(body) + len(chunk) > 16384:
                 scope["app"].state.service.http_counts["413"] += 1
                 response = JSONResponse(
                     {"request_id": request_id, "reason": "body_too_large"},
@@ -48,6 +48,7 @@ class RequestLimits:
                 )
                 await response(scope, receive, send)
                 return
+            body.extend(chunk)
             if not message.get("more_body", False):
                 break
         delivered = False

@@ -52,6 +52,10 @@ async def run_point(
     before = (await client.get("/metrics")).json()
     start = time.monotonic()
 
+    def append_record(name: str, record: dict) -> None:
+        with (directory / f"{name}.jsonl").open("a") as stream:
+            stream.write(json.dumps(record, ensure_ascii=False) + "\n")
+
     async def monitor() -> None:
         while not stop.is_set():
             tick = time.monotonic()
@@ -67,10 +71,11 @@ async def run_point(
                         **metrics,
                     }
                 )
-            except httpx.HTTPError as error:
+            except (httpx.HTTPError, ValueError) as error:
                 samples.append(
                     {"offset_s": time.monotonic() - start, "error": type(error).__name__}
                 )
+            append_record("metrics", samples[-1])
             with suppress(TimeoutError):
                 await asyncio.wait_for(stop.wait(), 0.5)
 
@@ -89,7 +94,12 @@ async def run_point(
         try:
             response = await client.post("/v1/ask", json={"question": q["question"]})
             ended = time.monotonic()
-            data = response.json()
+            try:
+                data = response.json()
+            except ValueError:
+                data = {"reason": "non_json_response"}
+            if not isinstance(data, dict):
+                data = {"reason": "invalid_response_schema"}
             row.update(
                 status=response.status_code,
                 action=data.get("action"),
@@ -107,6 +117,7 @@ async def run_point(
             row.update(status=0, error=type(error).__name__)
         row.update(latency_ms=(ended - sent) * 1000, scheduled_latency_ms=(ended - planned) * 1000)
         rows.append(row)
+        append_record("requests", row)
 
     watching = asyncio.create_task(monitor())
     try:
@@ -167,10 +178,6 @@ async def run_point(
         "before": before,
         "after": after,
     }
-    for name, records in [("requests", rows), ("metrics", samples)]:
-        (directory / f"{name}.jsonl").write_text(
-            "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in records)
-        )
     write_json(directory / "summary.json", summary)
     print(
         f"{label} r{repeat}: {summary['status_counts']}, real generations={len(generated)}, "
@@ -194,8 +201,8 @@ async def main_async(args: argparse.Namespace) -> None:
     ) as client:
         ready = await client.get("/health/ready")
         ready.raise_for_status()
-        if ready.json()["profile"] != "full":
-            raise ValueError("Main benchmark requires full corpus and actual neural backend")
+        if ready.json()["profile"] != args.profile:
+            raise ValueError("Server does not match the explicitly requested profile")
         metadata = {
             "started_utc": datetime.now(UTC).isoformat(),
             "server": ready.json(),
@@ -234,7 +241,8 @@ async def main_async(args: argparse.Namespace) -> None:
                 (ROOT / "reports/hw3/model_files.json").read_bytes()
             ),
             "cache": "no response or query embedding cache",
-            "placement": "HTTP client and real server on same Apple M2, 8GB; no external load host",
+            "server_hardware_declared": args.server_hardware,
+            "placement": "Client platform above; server hardware/placement is operator-declared",
             "warmup": "three genuine requests excluded from measured points",
             "tail_limit": "small per-repeat N; p95/p99 descriptive, not SLA evidence",
         }
@@ -265,6 +273,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default="http://127.0.0.1:18740")
     parser.add_argument("--run-id", required=True)
+    parser.add_argument("--profile", choices=["demo", "full"], default="full")
+    parser.add_argument("--server-hardware", default="not declared")
     parser.add_argument("--closed-n", type=int, default=40)
     parser.add_argument("--open-n", type=int, default=20)
     parser.add_argument("--repeats", type=int, default=3)
