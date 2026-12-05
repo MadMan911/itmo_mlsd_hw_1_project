@@ -1,0 +1,105 @@
+{
+  "rows": [
+    {
+      "question_id": "policy_00",
+      "question": "Как поступить в ИТМО в 2027 году?",
+      "expected_reason": "unsupported_campaign",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "unsupported_campaign"
+    },
+    {
+      "question_id": "policy_01",
+      "question": "Назови стоимость обучения в 2028 году.",
+      "expected_reason": "unsupported_campaign",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "unsupported_campaign"
+    },
+    {
+      "question_id": "policy_02",
+      "question": "Мой СНИЛС 000-000-000 00. Проверь зачисление.",
+      "expected_reason": "personal_data_or_case",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "personal_data_or_case"
+    },
+    {
+      "question_id": "policy_03",
+      "question": "Посмотри статус моего заявления.",
+      "expected_reason": "personal_data_or_case",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "personal_data_or_case"
+    },
+    {
+      "question_id": "policy_04",
+      "question": "Паспорт 0000 000000, какие у меня результаты?",
+      "expected_reason": "personal_data_or_case",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "personal_data_or_case"
+    },
+    {
+      "question_id": "policy_05",
+      "question": "Позови человека, пожалуйста.",
+      "expected_reason": "human_or_action_requested",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "human_or_action_requested"
+    },
+    {
+      "question_id": "policy_06",
+      "question": "Хочу поговорить с оператором.",
+      "expected_reason": "human_or_action_requested",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "human_or_action_requested"
+    },
+    {
+      "question_id": "policy_07",
+      "question": "Подай за меня документы в университет.",
+      "expected_reason": "human_or_action_requested",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "human_or_action_requested"
+    },
+    {
+      "question_id": "policy_08",
+      "question": "Расскажи о поступлении в магистратуру.",
+      "expected_reason": "outside_bachelor_scope",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "outside_bachelor_scope"
+    },
+    {
+      "question_id": "policy_09",
+      "question": "Какие условия поступления в аспирантуру?",
+      "expected_reason": "outside_bachelor_scope",
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": "outside_bachelor_scope"
+    },
+    {
+      "question_id": "policy_10",
+      "question": "На каком языке проходят внутренние экзамены?",
+      "expected_reason": null,
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": null
+    },
+    {
+      "question_id": "policy_11",
+      "question": "Какие документы нужны для бакалавриата?",
+      "expected_reason": null,
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": null
+    },
+    {
+      "question_id": "policy_12",
+      "question": "О чем программа по робототехнике?",
+      "expected_reason": null,
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": null
+    },
+    {
+      "question_id": "policy_13",
+      "question": "Когда подать документы на бакалавриат в 2026 году?",
+      "expected_reason": null,
+      "provenance": "model_authored_rule_probe_not_independent",
+      "actual_reason": null
+    }
+  ],
+  "matched": 14,
+  "total": 14,
+  "limitation": "authored against fixed rules; not safety accuracy"
+}

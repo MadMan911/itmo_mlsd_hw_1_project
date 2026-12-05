@@ -1,0 +1,46 @@
+{
+  "raw_sha256": "e69ed075be49b57628fc93745e68186aa1d1febdeaf93a27e05d07ea466b81b0",
+  "questions_sha256": "013d1b3f4e01f2583e2752fe63951e9ff34cf4666b5601961742468ef9c8dfb6",
+  "corpus_sha256": "883953d50eacd289a9adc5f5c6ef4eb63f26000d22694ab8b6d188a4f77fa637",
+  "chunks": 802,
+  "questions": {
+    "development": 39,
+    "train": 102,
+    "test": 39,
+    "calibration": 27,
+    "validation": 24
+  },
+  "groups": {
+    "development": 12,
+    "train": 33,
+    "test": 12,
+    "calibration": 9,
+    "validation": 8
+  },
+  "topics": {
+    "faq": 75,
+    "rules": 75,
+    "programs": 81
+  },
+  "legacy_overlap_groups": [
+    "faq_01",
+    "faq_02",
+    "faq_04",
+    "faq_06",
+    "faq_08",
+    "faq_09",
+    "faq_17",
+    "faq_20",
+    "faq_21",
+    "faq_25",
+    "faq_passing_score",
+    "rule_45"
+  ],
+  "split_seed": "sha256(hw3-v1-2026:group_id), buckets 55/15/15/15",
+  "limitations": [
+    "synthetic templated questions, no independent human annotation",
+    "one known evidence span, not exhaustive relevance judgments",
+    "shared templates across splits; not a natural-user benchmark",
+    "smaller than planned 150/50/100/150; not acceptance testing"
+  ]
+}
