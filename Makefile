@@ -1,4 +1,4 @@
-.PHONY: install lint format test collect prepare eda notebook baseline
+.PHONY: install lint format test collect prepare eda notebook baseline hw3-check hw3-plots
 
 install:
 	uv sync --group eda --locked
@@ -34,3 +34,11 @@ notebook:
 
 baseline:
 	uv run --group eda python scripts/evaluate_bm25.py --snapshot $(SNAPSHOT) --output-id $(BASELINE_RUN)
+
+# Full local experiment: see reports/hw3_models.md for immutable artifact handling.
+hw3-check:
+	uv run --group eda --group training python -m scripts.hw3_validate
+	uv run --group eda --group training python -m pytest
+
+hw3-plots:
+	uv run --group eda python -m scripts.hw3_plots

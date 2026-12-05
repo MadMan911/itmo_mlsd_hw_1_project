@@ -24,6 +24,12 @@ eda = [
     "pypdf>=7.0.1",
     "rank-bm25>=0.2.2",
 ]
+training = ["scikit-learn>=1.9.1"]
+ml = [
+    {include-group = "training"},
+    "mlx-lm>=0.32.2; sys_platform == 'darwin'",
+    "sentence-transformers>=6.3.0",
+]
 
 [build-system]
 requires = ["hatchling"]

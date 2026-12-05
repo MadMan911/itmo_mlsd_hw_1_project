@@ -1,0 +1,359 @@
+{
+  "proxy": "known supporting evidence in top1, not answer correctness",
+  "model_sha256": "632240f1074e0eb77ade0c2784e244044862f0e628526738edbbeecc19a359fb",
+  "models": {
+    "B0": {
+      "threshold": 0.7503492524856831,
+      "selected": {
+        "threshold": 0.7503492524856831,
+        "accepted": 10,
+        "groups": 4,
+        "coverage": 0.37037037037037035,
+        "evidence_precision": 1.0
+      },
+      "curve": [
+        {
+          "threshold": 0.0,
+          "accepted": 27,
+          "groups": 9,
+          "coverage": 1.0,
+          "evidence_precision": 0.7407407407407407
+        },
+        {
+          "threshold": 0.5536379625125197,
+          "accepted": 27,
+          "groups": 9,
+          "coverage": 1.0,
+          "evidence_precision": 0.7407407407407407
+        },
+        {
+          "threshold": 0.5953298922909208,
+          "accepted": 25,
+          "groups": 9,
+          "coverage": 0.9259259259259259,
+          "evidence_precision": 0.72
+        },
+        {
+          "threshold": 0.6302316270798566,
+          "accepted": 23,
+          "groups": 9,
+          "coverage": 0.8518518518518519,
+          "evidence_precision": 0.782608695652174
+        },
+        {
+          "threshold": 0.6575477311522895,
+          "accepted": 22,
+          "groups": 8,
+          "coverage": 0.8148148148148148,
+          "evidence_precision": 0.7727272727272727
+        },
+        {
+          "threshold": 0.674046163866815,
+          "accepted": 20,
+          "groups": 8,
+          "coverage": 0.7407407407407407,
+          "evidence_precision": 0.85
+        },
+        {
+          "threshold": 0.6845550038104143,
+          "accepted": 19,
+          "groups": 7,
+          "coverage": 0.7037037037037037,
+          "evidence_precision": 0.8947368421052632
+        },
+        {
+          "threshold": 0.6961994859692772,
+          "accepted": 17,
+          "groups": 7,
+          "coverage": 0.6296296296296297,
+          "evidence_precision": 0.8823529411764706
+        },
+        {
+          "threshold": 0.7037418257383977,
+          "accepted": 16,
+          "groups": 6,
+          "coverage": 0.5925925925925926,
+          "evidence_precision": 0.9375
+        },
+        {
+          "threshold": 0.7215710604894191,
+          "accepted": 14,
+          "groups": 6,
+          "coverage": 0.5185185185185185,
+          "evidence_precision": 0.9285714285714286
+        },
+        {
+          "threshold": 0.728550235707808,
+          "accepted": 13,
+          "groups": 5,
+          "coverage": 0.48148148148148145,
+          "evidence_precision": 0.9230769230769231
+        },
+        {
+          "threshold": 0.7325146850250966,
+          "accepted": 11,
+          "groups": 5,
+          "coverage": 0.4074074074074074,
+          "evidence_precision": 0.9090909090909091
+        },
+        {
+          "threshold": 0.7503492524856831,
+          "accepted": 10,
+          "groups": 4,
+          "coverage": 0.37037037037037035,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.7627401534048155,
+          "accepted": 9,
+          "groups": 3,
+          "coverage": 0.3333333333333333,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.7831439757139674,
+          "accepted": 7,
+          "groups": 3,
+          "coverage": 0.25925925925925924,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.7836906549088803,
+          "accepted": 5,
+          "groups": 3,
+          "coverage": 0.18518518518518517,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.8018462099874077,
+          "accepted": 4,
+          "groups": 2,
+          "coverage": 0.14814814814814814,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.8646377411326263,
+          "accepted": 3,
+          "groups": 1,
+          "coverage": 0.1111111111111111,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.8714233667147401,
+          "accepted": 1,
+          "groups": 1,
+          "coverage": 0.037037037037037035,
+          "evidence_precision": 1.0
+        }
+      ]
+    },
+    "M1": {
+      "threshold": 0.0,
+      "selected": {
+        "threshold": 0.0,
+        "accepted": 27,
+        "groups": 9,
+        "coverage": 1.0,
+        "evidence_precision": 1.0
+      },
+      "curve": [
+        {
+          "threshold": 0.0,
+          "accepted": 27,
+          "groups": 9,
+          "coverage": 1.0,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.6862909057430356,
+          "accepted": 27,
+          "groups": 9,
+          "coverage": 1.0,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.87244336823552,
+          "accepted": 26,
+          "groups": 9,
+          "coverage": 0.9629629629629629,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.8898917516491944,
+          "accepted": 25,
+          "groups": 9,
+          "coverage": 0.9259259259259259,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.8992722503469264,
+          "accepted": 24,
+          "groups": 9,
+          "coverage": 0.8888888888888888,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9222013249243091,
+          "accepted": 23,
+          "groups": 9,
+          "coverage": 0.8518518518518519,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9287968409044907,
+          "accepted": 22,
+          "groups": 9,
+          "coverage": 0.8148148148148148,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9339062558481604,
+          "accepted": 21,
+          "groups": 8,
+          "coverage": 0.7777777777777778,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.937927359712522,
+          "accepted": 20,
+          "groups": 8,
+          "coverage": 0.7407407407407407,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9554069760352155,
+          "accepted": 19,
+          "groups": 8,
+          "coverage": 0.7037037037037037,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9578293423451368,
+          "accepted": 18,
+          "groups": 8,
+          "coverage": 0.6666666666666666,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9619654830962292,
+          "accepted": 17,
+          "groups": 8,
+          "coverage": 0.6296296296296297,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9630614832213876,
+          "accepted": 16,
+          "groups": 8,
+          "coverage": 0.5925925925925926,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9692555909382519,
+          "accepted": 15,
+          "groups": 7,
+          "coverage": 0.5555555555555556,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.975163635823666,
+          "accepted": 14,
+          "groups": 6,
+          "coverage": 0.5185185185185185,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9786416819564709,
+          "accepted": 13,
+          "groups": 5,
+          "coverage": 0.48148148148148145,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9799990879943106,
+          "accepted": 12,
+          "groups": 5,
+          "coverage": 0.4444444444444444,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9838739497809048,
+          "accepted": 11,
+          "groups": 4,
+          "coverage": 0.4074074074074074,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.988583145685831,
+          "accepted": 10,
+          "groups": 4,
+          "coverage": 0.37037037037037035,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9893607221332941,
+          "accepted": 9,
+          "groups": 4,
+          "coverage": 0.3333333333333333,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9930931862366572,
+          "accepted": 8,
+          "groups": 4,
+          "coverage": 0.2962962962962963,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9938349795065867,
+          "accepted": 7,
+          "groups": 4,
+          "coverage": 0.25925925925925924,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9939129656144596,
+          "accepted": 6,
+          "groups": 4,
+          "coverage": 0.2222222222222222,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9953838296390395,
+          "accepted": 5,
+          "groups": 3,
+          "coverage": 0.18518518518518517,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9960101274675754,
+          "accepted": 4,
+          "groups": 3,
+          "coverage": 0.14814814814814814,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9966701167286892,
+          "accepted": 3,
+          "groups": 2,
+          "coverage": 0.1111111111111111,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9968267774487376,
+          "accepted": 2,
+          "groups": 1,
+          "coverage": 0.07407407407407407,
+          "evidence_precision": 1.0
+        },
+        {
+          "threshold": 0.9982419226063304,
+          "accepted": 1,
+          "groups": 1,
+          "coverage": 0.037037037037037035,
+          "evidence_precision": 1.0
+        }
+      ]
+    }
+  }
+}

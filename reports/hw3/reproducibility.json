@@ -1,0 +1,7 @@
+{
+  "corpus_rebuild": "byte-identical",
+  "reranker_retrain": "byte-identical",
+  "reranker_sha256": "632240f1074e0eb77ade0c2784e244044862f0e628526738edbbeecc19a359fb",
+  "checks": "23 pytest tests, ruff, mypy, source offsets/hashes",
+  "note": "single final generation run; no post-test prompt/model/threshold tuning"
+}

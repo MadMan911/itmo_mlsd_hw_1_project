@@ -1,0 +1,100 @@
+{
+  "training_pairs": 5051,
+  "positive_pairs": 193,
+  "negative_pairs": 4858,
+  "training_groups": 33,
+  "trials": [
+    {
+      "C": 0.01,
+      "validation": {
+        "hit_at_5": 0.875,
+        "mrr_at_10": 0.8439153439153438,
+        "context_evidence": 0.9583333333333334,
+        "source_hit_at_5": 1.0
+      },
+      "train_log_loss": 0.3071856142792072,
+      "validation_log_loss": 0.33219600024966417
+    },
+    {
+      "C": 0.1,
+      "validation": {
+        "hit_at_5": 0.875,
+        "mrr_at_10": 0.75,
+        "context_evidence": 0.9583333333333334,
+        "source_hit_at_5": 1.0
+      },
+      "train_log_loss": 0.3024325157737411,
+      "validation_log_loss": 0.33574499818938336
+    },
+    {
+      "C": 1.0,
+      "validation": {
+        "hit_at_5": 0.8333333333333334,
+        "mrr_at_10": 0.7006944444444444,
+        "context_evidence": 0.875,
+        "source_hit_at_5": 1.0
+      },
+      "train_log_loss": 0.30275559820569675,
+      "validation_log_loss": 0.3502858110462748
+    },
+    {
+      "C": 10.0,
+      "validation": {
+        "hit_at_5": 0.7916666666666666,
+        "mrr_at_10": 0.6923611111111111,
+        "context_evidence": 0.8333333333333334,
+        "source_hit_at_5": 1.0
+      },
+      "train_log_loss": 0.3028124304680418,
+      "validation_log_loss": 0.3600460718003695
+    }
+  ],
+  "selected_C": 0.01,
+  "learning_curve": [
+    {
+      "train_groups": 8,
+      "train_pairs": 1345,
+      "train_log_loss": 0.27112707335346314,
+      "validation_log_loss": 0.356968451773045
+    },
+    {
+      "train_groups": 16,
+      "train_pairs": 2508,
+      "train_log_loss": 0.24837700732643292,
+      "validation_log_loss": 0.28522984874905777
+    },
+    {
+      "train_groups": 24,
+      "train_pairs": 3665,
+      "train_log_loss": 0.2658340327114638,
+      "validation_log_loss": 0.27002859392758155
+    },
+    {
+      "train_groups": 33,
+      "train_pairs": 5051,
+      "train_log_loss": 0.3071856142792072,
+      "validation_log_loss": 0.33219600024966417
+    }
+  ],
+  "train": {
+    "hit_at_5": 0.9509803921568627,
+    "mrr_at_10": 0.8370915032679738,
+    "context_evidence": 0.9509803921568627,
+    "source_hit_at_5": 0.9803921568627451
+  },
+  "validation_B0": {
+    "hit_at_5": 0.875,
+    "mrr_at_10": 0.5979166666666667,
+    "context_evidence": 0.875,
+    "source_hit_at_5": 1.0
+  },
+  "validation_M1": {
+    "hit_at_5": 0.875,
+    "mrr_at_10": 0.8439153439153438,
+    "context_evidence": 0.9583333333333334,
+    "source_hit_at_5": 1.0
+  },
+  "model_sha256": "632240f1074e0eb77ade0c2784e244044862f0e628526738edbbeecc19a359fb",
+  "label_limitation": "unjudged candidates treated as negatives; qrels incomplete",
+  "training_boundary": "only train fits scaler/weights; validation selects C; test unused"
+}
