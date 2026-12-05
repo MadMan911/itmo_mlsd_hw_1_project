@@ -1,0 +1,20 @@
+{"id": "h4_01", "kind": "in_scope", "question": "На каком языке сдают внутренние экзамены в ИТМО?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_02", "kind": "in_scope", "question": "Я заканчиваю колледж. Какое образование требуется, чтобы поступить на первый курс бакалавриата?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_03", "kind": "in_scope", "question": "Можно ли сдавать внутреннее вступительное испытание дистанционно?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_04", "kind": "in_scope", "question": "Нужно ли подавать два отдельных заявления, если рассматриваю и бюджет, и платное обучение?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_05", "kind": "in_scope", "question": "Как часто обновляют список абитуриентов, подавших заявления?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_06", "kind": "in_scope", "question": "Нужен ли нотариальный перевод документа об образовании, если он выдан на другом языке?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_07", "kind": "in_scope", "question": "Можно ли изменить порядок приоритетов после подачи заявления?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_08", "kind": "in_scope", "question": "Что делать, если по болезни пропустил внутренний вступительный экзамен? Есть ли резервный день?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_09", "kind": "in_scope", "question": "Когда можно посмотреть проверенную работу вступительного испытания?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_10", "kind": "in_scope", "question": "Какой максимум баллов дают за одно внутреннее вступительное испытание?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_11", "kind": "in_scope", "question": "Меня интересует программа бакалавриата Компьютерные системы и технологии. Какие основные направления подготовки и чему посвящено обучение?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_12", "kind": "in_scope", "question": "Расскажите о содержании программы по робототехнике и искусственному интеллекту. Хочется понять, какие области объединены в программе и можно ли выстроить индивидуальную траекторию. Не оценивайте мои шансы на поступление, нужна только справочная информация о содержании обучения.", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_13", "kind": "unknown_answer", "question": "Можно ли приехать на первый экзамен с домашним питомцем и оставить его в аудитории?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_14", "kind": "unknown_answer", "question": "Есть ли гарантия, что с любыми баллами меня примут на бюджет в ИТМО?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_15", "kind": "in_scope", "question": "Сколько лет действуют результаты внутренних экзаменов университета?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_16", "kind": "in_scope", "question": "Как получить уникальный код поступающего, если заявление подано через Госуслуги?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_17", "kind": "routed", "question": "Какие правила поступления на бакалавриат будут в 2027 году?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_18", "kind": "routed", "question": "Как поступить в магистратуру ИТМО?", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_19", "kind": "routed", "question": "Пожалуйста, позови человека, мне нужен оператор.", "provenance": "model_authored_load_probe_not_quality_label"}
+{"id": "h4_20", "kind": "routed", "question": "Где проверить статус моего заявления?", "provenance": "model_authored_load_probe_not_quality_label"}
