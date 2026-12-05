@@ -148,6 +148,8 @@ async def run_point(
         "target_rps": rate,
         "duration_s": duration,
         "completed_http_rps": len(rows) / duration,
+        "observed_arrival_rps": (len(rows) - 1)
+        / max(max(r["send_offset_s"] for r in rows) - min(r["send_offset_s"] for r in rows), 1e-9),
         "http_200_rps": len(success) / duration,
         "completed_generation_rps": len(generated) / duration,
         "status_counts": dict(Counter(str(r["status"]) for r in rows)),
