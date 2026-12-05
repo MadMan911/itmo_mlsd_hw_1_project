@@ -448,22 +448,22 @@ FRT измеряем от поступления запроса до перво�
 
 ```mermaid
 flowchart LR
-    C["curl / OpenAPI / HTTP-клиент"] --> A["FastAPI, один process\nвалидация, body limit, request ID"]
-    A --> Q["Admission: 4 места\n1 active + 3 waiting, deadline 10 с"]
+    C["curl / OpenAPI / HTTP-клиент"] --> A["FastAPI, один process<br/>валидация, body limit, request ID"]
+    A --> Q["Admission: 4 места<br/>1 active + 3 waiting, deadline 10 с"]
     Q --> W["Dedicated inference thread"]
     W --> P["Правила домена и персональных случаев"]
-    P --> E["multilingual-e5-small\nCPU: embedding нового вопроса"]
-    E --> R["BM25 + dense top-30 union\nобученный logistic reranker"]
-    R --> X["Целые фрагменты: 900 слов\nprompt до 3072 токенов"]
-    X --> G["Qwen 1.5B 4-bit / MLX Metal\ngreedy, до 128 новых токенов"]
-    G --> V["Ссылка, отказ, truncation, порог\nanswer либо escalate + draft"]
+    P --> E["multilingual-e5-small<br/>CPU: embedding нового вопроса"]
+    E --> R["BM25 + dense top-30 union<br/>обученный logistic reranker"]
+    R --> X["Целые фрагменты: 900 слов<br/>prompt до 3072 токенов"]
+    X --> G["Qwen 1.5B 4-bit / MLX Metal<br/>greedy, до 128 новых токенов"]
+    G --> V["Ссылка, отказ, truncation, порог<br/>answer либо escalate + draft"]
     P -->|ранняя эскалация| V
     V --> A
-    D["Serving index: 802 chunks\npassage vectors + SHA-256"] --> R
-    M["Локальные pinned веса\nreranker + calibration"] --> E
+    D["Serving index: 802 chunks<br/>passage vectors + SHA-256"] --> R
+    M["Локальные pinned веса<br/>reranker + calibration"] --> E
     M --> R
     M --> G
-    A --> O["JSON /metrics\nстатусы, очередь, времена, память"]
+    A --> O["JSON /metrics<br/>статусы, очередь, времена, память"]
     W --> O
     A --> H["/health/live и /health/ready"]
 ```

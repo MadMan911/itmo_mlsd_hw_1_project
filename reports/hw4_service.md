@@ -51,7 +51,7 @@ Apple M2, 8 ГБ unified memory, macOS 15.3.1 arm64, Python 3.11.15. Один pr
 
 | Проверка | Наблюдение | Доказательство |
 |---|---|---|
-| Новый вопрос к full | Настоящие новые токены, источники, answer либо объяснимая эскалация | [full_v1.json](hw4/smoke/full_v1.json) |
+| Новый вопрос к full | Настоящие новые токены, источники, answer либо объяснимая эскалация; финальный код также запущен из исходного checkout | [full_v1.json](hw4/smoke/full_v1.json), [original_checkout_v1.json](hw4/smoke/original_checkout_v1.json) |
 | Отсутствие артефактов | Live 200, ready/ask 503 | [missing_artifacts.json](hw4/smoke/missing_artifacts.json) |
 | Клиент отключён через 1,002 с | Worker удержал слот; освобождение через 3,670 с от старта, следующий запрос 200 с новыми токенами | [cancellation_v1.json](hw4/smoke/cancellation_v1.json) |
 | Deadline 0,25 с, queue_limit=0 | 504 через 0,253 с, следующий 429 пока занят, освобождение через 0,367 с; восстановление | [deadline_v1.json](hw4/smoke/deadline_v1.json) |

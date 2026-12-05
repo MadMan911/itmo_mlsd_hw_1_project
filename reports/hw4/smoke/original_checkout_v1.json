@@ -1,0 +1,175 @@
+{
+  "ready": {
+    "ready": true,
+    "failure": null,
+    "version": "ce0d9191bc6137b7",
+    "profile": "full"
+  },
+  "checks": [
+    {
+      "question": "Какой язык используют на внутренних экзаменах ИТМО?",
+      "status": 200,
+      "latency_s": 4.939667917002225,
+      "response": {
+        "request_id": "2533a51c-20d7-41b3-a404-013263fbe2d3",
+        "action": "escalate",
+        "reason": "missing_or_invalid_citation",
+        "answer": null,
+        "draft_answer": "На внутренних экзаменах ИТМО используют один или несколько иностранных языков, по которым поступающие могут использовать результаты ЕГЭ.",
+        "sources": [
+          {
+            "number": 1,
+            "url": "https://abit.itmo.ru/page/105",
+            "title": "Вступительные экзамены в вуз - примеры тестирования от ИТМО"
+          },
+          {
+            "number": 2,
+            "url": "https://abit.itmo.ru/page/74",
+            "title": "Вступительные испытания бакалавриата в ИТМО"
+          },
+          {
+            "number": 3,
+            "url": "https://abit.itmo.ru/page/74",
+            "title": "Вступительные испытания бакалавриата в ИТМО"
+          },
+          {
+            "number": 4,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 5,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 6,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          }
+        ],
+        "confidence": 0.8301002645552278,
+        "version": "ce0d9191bc6137b7",
+        "profile": "full",
+        "timings_ms": {
+          "embedding": 247.9720409901347,
+          "retrieval": 13.676250004209578,
+          "prompt": 15.239250002196059,
+          "generation": 4629.513958992902,
+          "queue": 8.85399998514913,
+          "server_total": 4931.5469169814605
+        },
+        "prompt_tokens": 2729,
+        "generated_tokens": 39,
+        "truncated": false,
+        "mlx_peak_gb": 1.30751472
+      }
+    },
+    {
+      "question": "Если заявление уже отправлено, разрешается ли потом поменять приоритеты?",
+      "status": 200,
+      "latency_s": 3.5300137079902925,
+      "response": {
+        "request_id": "c58f5c94-861a-42a6-a452-314a0be0b23e",
+        "action": "answer",
+        "reason": "checks_passed",
+        "answer": "Да, заявление об изменении приоритетов можно подать после подачи документов. Вы можете найти информацию об этом в разделе \"Подача документов\" [1].",
+        "draft_answer": "Да, заявление об изменении приоритетов можно подать после подачи документов. Вы можете найти информацию об этом в разделе \"Подача документов\" [1].",
+        "sources": [
+          {
+            "number": 1,
+            "url": "https://abit.itmo.ru/page/90",
+            "title": "Помощь в заполнении документов на поступление в бакалавриат в ИТМО"
+          },
+          {
+            "number": 2,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 3,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 4,
+            "url": "https://abit.itmo.ru/page/90",
+            "title": "Помощь в заполнении документов на поступление в бакалавриат в ИТМО"
+          },
+          {
+            "number": 5,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 6,
+            "url": "https://abit.itmo.ru/faq",
+            "title": "Популярные вопросы о ИТМО"
+          },
+          {
+            "number": 7,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 8,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 9,
+            "url": "https://abit.itmo.ru/faq",
+            "title": "Популярные вопросы о ИТМО"
+          },
+          {
+            "number": 10,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          }
+        ],
+        "confidence": 0.5038805519627789,
+        "version": "ce0d9191bc6137b7",
+        "profile": "full",
+        "timings_ms": {
+          "embedding": 61.858291999669746,
+          "retrieval": 2.7861249982379377,
+          "prompt": 20.549416018184274,
+          "generation": 3439.415624976391,
+          "queue": 1.11779200960882,
+          "server_total": 3527.598000015132
+        },
+        "prompt_tokens": 2407,
+        "generated_tokens": 40,
+        "truncated": false,
+        "mlx_peak_gb": 1.310003816
+      }
+    }
+  ],
+  "purpose": "Final full runtime launched from original user checkout after transfer",
+  "metrics": {
+    "ready": true,
+    "active": 0,
+    "waiting": 0,
+    "occupied": 0,
+    "capacity": 4,
+    "max_occupied": 1,
+    "completed_inferences": 2,
+    "completed_generations": 2,
+    "cancelled_jobs": 0,
+    "http_counts": {
+      "200": 2
+    },
+    "outcomes": {
+      "escalate:missing_or_invalid_citation": 1,
+      "answer:checks_passed": 1
+    },
+    "startup_s": 17.21465745801106,
+    "startup_failure": null,
+    "version": "ce0d9191bc6137b7",
+    "profile": "full",
+    "deadline_s": 10.0,
+    "max_tokens": 128,
+    "rss_bytes": 247660544,
+    "rss_peak_bytes": 1197752320
+  }
+}
