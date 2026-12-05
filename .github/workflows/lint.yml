@@ -11,6 +11,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
-      - run: uv sync --group eda --group training --locked
+      - run: uv sync --group eda --group training --group serving --locked
       - run: uv run pre-commit run --all-files --show-diff-on-failure
-      - run: uv run --group eda --group training pytest
+      - run: uv run --group eda --group training --group serving pytest
