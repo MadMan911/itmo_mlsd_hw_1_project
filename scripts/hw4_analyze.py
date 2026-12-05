@@ -59,8 +59,10 @@ def main() -> None:
             "error_p95_ms": quantile(errors, "latency_ms", 95),
             "non_200_fraction": len(errors) / len(rows),
             "generation_rps_mean": float(np.mean([s["completed_generation_rps"] for s in points])),
-            "generation_rps_sd": float(
-                np.std([s["completed_generation_rps"] for s in points], ddof=1)
+            "generation_rps_sd": (
+                float(np.std([s["completed_generation_rps"] for s in points], ddof=1))
+                if len(points) > 1
+                else None
             ),
             "http_rps_mean": float(np.mean([s["completed_http_rps"] for s in points])),
             "observed_arrival_rps_mean": float(
@@ -114,7 +116,7 @@ def main() -> None:
         axes[1].errorbar(
             positions,
             [r["generation_rps_mean"] for r in rows],
-            yerr=[r["generation_rps_sd"] for r in rows],
+            yerr=[r["generation_rps_sd"] or 0 for r in rows],
             fmt="o-",
             capsize=4,
         )
@@ -131,7 +133,8 @@ def main() -> None:
             ax.set_xlabel("Client concurrency" if mode == "closed" else "Offered requests/s")
             ax.grid(axis="y", alpha=0.2)
         fig.suptitle(
-            f"Real E5 + Qwen, {mode} loop: three repeats; HTTP 200 includes routing refusals"
+            f"Real E5 + Qwen, {mode}: repeats={report['repeats_per_profile']}; "
+            "HTTP 200 includes routing refusals"
         )
         fig.tight_layout()
         fig.savefig(figures / f"{mode}.png", dpi=150)

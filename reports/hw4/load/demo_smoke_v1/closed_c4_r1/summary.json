@@ -1,0 +1,98 @@
+{
+  "label": "closed_c4",
+  "repeat": 1,
+  "requests": 2,
+  "concurrency": 4,
+  "target_rps": null,
+  "duration_s": 3.333888915978605,
+  "completed_http_rps": 0.5999000117893655,
+  "observed_arrival_rps": 3557.6681448980103,
+  "http_200_rps": 0.5999000117893655,
+  "completed_generation_rps": 0.5999000117893655,
+  "status_counts": {
+    "200": 2
+  },
+  "actions": {
+    "escalate": 2
+  },
+  "reasons": {
+    "demo_not_calibrated": 2
+  },
+  "generation_count": 2,
+  "generated_latency_ms": {
+    "p50": 2587.6394789956976,
+    "p95": 3258.272660098737,
+    "p99": 3317.8844984190073
+  },
+  "all_latency_ms": {
+    "p50": 2587.6394789956976,
+    "p95": 3258.272660098737,
+    "p99": 3317.8844984190073
+  },
+  "rejected_latency_ms": {
+    "p50": null,
+    "p95": null,
+    "p99": null
+  },
+  "max_launch_delay_ms": 0.000459025613963604,
+  "health_latency_ms": {
+    "p50": 2.5095829914789647,
+    "p95": 3.0720126902451734,
+    "p99": 3.20840252272319
+  },
+  "health_errors": 0,
+  "rss_peak_bytes": 1448378368,
+  "max_observed_waiting": 1,
+  "before": {
+    "ready": true,
+    "active": 0,
+    "waiting": 0,
+    "occupied": 0,
+    "capacity": 4,
+    "max_occupied": 2,
+    "completed_inferences": 13,
+    "completed_generations": 12,
+    "cancelled_jobs": 0,
+    "http_counts": {
+      "200": 13
+    },
+    "outcomes": {
+      "escalate:demo_not_calibrated": 12,
+      "escalate:input_token_budget_exceeded": 1
+    },
+    "startup_s": 6.793769042007625,
+    "startup_failure": null,
+    "version": "f610377cc346c585",
+    "profile": "demo",
+    "deadline_s": 10.0,
+    "max_tokens": 128,
+    "rss_bytes": 223510528,
+    "rss_peak_bytes": 1448378368
+  },
+  "after": {
+    "ready": true,
+    "active": 0,
+    "waiting": 0,
+    "occupied": 0,
+    "capacity": 4,
+    "max_occupied": 2,
+    "completed_inferences": 15,
+    "completed_generations": 14,
+    "cancelled_jobs": 0,
+    "http_counts": {
+      "200": 15
+    },
+    "outcomes": {
+      "escalate:demo_not_calibrated": 14,
+      "escalate:input_token_budget_exceeded": 1
+    },
+    "startup_s": 6.793769042007625,
+    "startup_failure": null,
+    "version": "f610377cc346c585",
+    "profile": "demo",
+    "deadline_s": 10.0,
+    "max_tokens": 128,
+    "rss_bytes": 219512832,
+    "rss_peak_bytes": 1448378368
+  }
+}

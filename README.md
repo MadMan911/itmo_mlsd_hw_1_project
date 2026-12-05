@@ -45,6 +45,26 @@ UniAssist — проект ассистента в Telegram. Целевое по
 
 Команды и ограничения воспроизведения приведены в [отчёте HW3](reports/hw3_models.md). Проверить публичные контракты и тесты можно без скачивания моделей: `make hw3-check`. Построить графики из сохранённых результатов: `make hw3-plots`.
 
+## Что сделано в HW4
+
+Реализован локальный HTTP-сервис с настоящими E5 и Qwen. Новый вопрос проходит вычисление embedding, hybrid retrieval и обученный reranker, генерацию и проверки. Есть очередь с ограниченным приёмом, дедлайн, отмена, readiness и JSON-метрики. В открытом demo доступны 24 коротких фрагмента без исторического локального снимка; full использует прежние 802 фрагмента. Качество для живого пилота не подтверждено.
+
+- [Запуск, curl, контракт и ограничения](docs/HW4_RUNBOOK.md).
+- [Отчёт и результаты нагрузки](reports/hw4_service.md), [внедрение](docs/ml_system_design_doc.md), §4.
+- [Чеклист HW4](docs/HW4_CHECKLIST.md), [протокол замеров](docs/HW4_LOAD_PROTOCOL.md).
+
+После установки зависимостей и pinned-весов по runbook:
+
+```bash
+make serve        # настоящий E5 + Qwen на macOS Apple Silicon, demo
+# В другом терминале после успешного /health/ready:
+curl -s http://127.0.0.1:18740/v1/ask \
+  -H 'Content-Type: application/json' \
+  -d '{"question":"На каком языке сдают внутренние экзамены?"}'
+```
+
+Сервис предназначен для локального оператора/ревьюера: `draft_answer` не является проверенным ответом, а эскалация в API не отправляет сообщение реальному человеку.
+
 ## Планируемый стек
 
 Python 3.11 · FastAPI · aiogram · LangGraph · Qdrant · bge-m3 / bge-reranker · YandexGPT / GigaChat / self-hosted LLM · PostgreSQL · Redis · MLflow · Prometheus + Grafana · Docker Compose
@@ -93,4 +113,5 @@ make baseline BASELINE_RUN=my_new_run
 - [x] Дизайн пилота с метриками, входными гейтами и остановкой
 - [ ] Сервисный RAG MVP
 - [ ] Агент, эскалация, guardrails
-- [ ] Сервис и пилот
+- [x] HW4: HTTP-инференс, очередь, внедрение и реальное нагрузочное тестирование
+- [ ] Живой пилот

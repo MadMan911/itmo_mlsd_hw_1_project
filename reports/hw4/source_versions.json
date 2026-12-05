@@ -1,0 +1,22 @@
+{
+  "benchmark_commit": "67de5de57c5d13e9b47e7782767f8b64ade318e5",
+  "benchmark_runtime": "daf3fc3ae4f74c8c",
+  "post_bounds_commit": "c7062b6b9a0bdb0456dd48548c4e5f31c392fca4",
+  "full_runtime": "ce0d9191bc6137b7",
+  "demo_runtime": "f610377cc346c585",
+  "source_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "api.py": "7c4118cb02a95b9278093af9e35597cdd4113dd7df3a478aa954262d82e94fc4",
+    "contracts.py": "6bc4bc74c2c78ace8c03bde27e18d11680b1870679ed6d516e7ce0f8d42ad8b0",
+    "corpus.py": "f4ebfb42d0ff0f4b031e4aeeaaddcd40ddbac5c6cc586f35728da1ef1e58d08d",
+    "inference.py": "dd3e806dc0b8880d310a600a62afb0f6932e57e6cacef8751475d00677d813d8",
+    "search.py": "29e0f94c830afe34227980e0429791043a3676bb34fdb34312ee2e2cca07f4a6",
+    "service.py": "3db48f4e6cf211ad9fcbbd4730df9314d71ffa3f7c0f42fab8dfaee96f5ad3c6",
+    "settings.py": "ae5c6ea2e625cac4a0937fbba1df4554b530f9d6fa63c9d56d601bc4d4541962"
+  },
+  "changes_after_benchmark": [
+    "Question-only prompt token bound before neural work and body-size check before buffer copy; ordinary RAG model, weights, prompt and thresholds unchanged",
+    "Load harness now appends partial observations and supports explicit demo/host declarations; main raw run remains unchanged"
+  ],
+  "note": "Demo smoke configuration records HEAD before its uncommitted changes were committed. Runtime fingerprints above reconstruct exactly from the recorded source checkpoint; no historical configuration was rewritten."
+}
