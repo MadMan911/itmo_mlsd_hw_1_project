@@ -1,0 +1,75 @@
+{
+  "started_utc": "2026-12-05T15:19:32.884332+00:00",
+  "server": {
+    "ready": true,
+    "failure": null,
+    "version": "daf3fc3ae4f74c8c",
+    "profile": "full"
+  },
+  "server_metrics": {
+    "ready": true,
+    "active": 0,
+    "waiting": 0,
+    "occupied": 0,
+    "capacity": 4,
+    "max_occupied": 1,
+    "completed_inferences": 3,
+    "completed_generations": 2,
+    "cancelled_jobs": 0,
+    "http_counts": {
+      "200": 3,
+      "422": 2,
+      "413": 1
+    },
+    "outcomes": {
+      "escalate:missing_or_invalid_citation": 1,
+      "answer:checks_passed": 1,
+      "escalate:unsupported_campaign": 1
+    },
+    "startup_s": 6.306031584012089,
+    "startup_failure": null,
+    "version": "daf3fc3ae4f74c8c",
+    "profile": "full",
+    "deadline_s": 10.0,
+    "max_tokens": 128,
+    "rss_bytes": 70451200,
+    "rss_peak_bytes": 1187414016
+  },
+  "url": "http://127.0.0.1:18740",
+  "os": "macOS-15.3.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "commit": "67de5de57c5d13e9b47e7782767f8b64ade318e5",
+  "matrix": {
+    "closed_concurrency": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "closed_n": 40,
+    "open_rates": [
+      0.1,
+      0.2,
+      0.4
+    ],
+    "open_n": 20,
+    "repeats": 3
+  },
+  "seed": 2026,
+  "questions_sha256": "ef406224641c571a9c1b2f8f2ed683dda3ba290cc3fba8c2fd0a51c94ca8dd54",
+  "packages": {
+    "fastapi": "0.165.2",
+    "uvicorn": "0.55.0",
+    "httpx": "0.28.1",
+    "numpy": "2.4.6",
+    "torch": "2.15.0",
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "sentence-transformers": "6.3.0"
+  },
+  "model_files_manifest_sha256": "3fdef7f2e8df6c6fc2c66fb44a92ffc85aef0bffcd025fc7e8894e4fc617720a",
+  "cache": "no response or query embedding cache",
+  "placement": "HTTP client and real server on same Apple M2, 8GB; no external load host",
+  "warmup": "three genuine requests excluded from measured points",
+  "tail_limit": "small per-repeat N; p95/p99 descriptive, not SLA evidence"
+}

@@ -1,0 +1,234 @@
+{
+  "ready": {
+    "ready": true,
+    "failure": null,
+    "version": "daf3fc3ae4f74c8c",
+    "profile": "full"
+  },
+  "metrics_before": {
+    "ready": true,
+    "active": 0,
+    "waiting": 0,
+    "occupied": 0,
+    "capacity": 4,
+    "max_occupied": 0,
+    "completed_inferences": 0,
+    "completed_generations": 0,
+    "cancelled_jobs": 0,
+    "http_counts": {},
+    "outcomes": {},
+    "startup_s": 6.306031584012089,
+    "startup_failure": null,
+    "version": "daf3fc3ae4f74c8c",
+    "profile": "full",
+    "deadline_s": 10.0,
+    "max_tokens": 128,
+    "rss_bytes": 261111808,
+    "rss_peak_bytes": 1187414016
+  },
+  "checks": [
+    {
+      "question": "Какой язык используют на внутренних вступительных экзаменах ИТМО?",
+      "status": 200,
+      "latency_s": 4.087450499995612,
+      "response": {
+        "request_id": "8907108c-ad64-4083-a67d-00ccf61ae175",
+        "action": "escalate",
+        "reason": "missing_or_invalid_citation",
+        "answer": null,
+        "draft_answer": "На внутренних вступительных экзаменах ИТМО используют русский язык.",
+        "sources": [
+          {
+            "number": 1,
+            "url": "https://abit.itmo.ru/page/105",
+            "title": "Вступительные экзамены в вуз - примеры тестирования от ИТМО"
+          },
+          {
+            "number": 2,
+            "url": "https://abit.itmo.ru/page/74",
+            "title": "Вступительные испытания бакалавриата в ИТМО"
+          },
+          {
+            "number": 3,
+            "url": "https://abit.itmo.ru/page/74",
+            "title": "Вступительные испытания бакалавриата в ИТМО"
+          },
+          {
+            "number": 4,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 5,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 6,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 7,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          }
+        ],
+        "confidence": 0.8051374542856292,
+        "version": "daf3fc3ae4f74c8c",
+        "profile": "full",
+        "timings_ms": {
+          "embedding": 235.65054198843427,
+          "retrieval": 9.80412500211969,
+          "prompt": 33.64429099019617,
+          "generation": 3800.2219169866294,
+          "queue": 1.2785409926436841,
+          "server_total": 4083.4277079848107
+        },
+        "prompt_tokens": 2784,
+        "generated_tokens": 22,
+        "truncated": false,
+        "mlx_peak_gb": 1.313151052
+      }
+    },
+    {
+      "question": "Разрешается ли изменить приоритеты после отправки заявления?",
+      "status": 200,
+      "latency_s": 3.6897975000028964,
+      "response": {
+        "request_id": "4a31b330-b79c-40a6-bf70-ba76930707fe",
+        "action": "answer",
+        "reason": "checks_passed",
+        "answer": "[1] Можно изменить приоритеты после подачи заявления в приемную комиссию. В заявлении о приеме указываются приоритеты зачисления, которые уменьшаются с возрастанием номеров. Высота приоритетов зачисления уменьшается с возрастанием указанных номеров.",
+        "draft_answer": "[1] Можно изменить приоритеты после подачи заявления в приемную комиссию. В заявлении о приеме указываются приоритеты зачисления, которые уменьшаются с возрастанием номеров. Высота приоритетов зачисления уменьшается с возрастанием указанных номеров.",
+        "sources": [
+          {
+            "number": 1,
+            "url": "https://abit.itmo.ru/page/90",
+            "title": "Помощь в заполнении документов на поступление в бакалавриат в ИТМО"
+          },
+          {
+            "number": 2,
+            "url": "https://abit.itmo.ru/page/90",
+            "title": "Помощь в заполнении документов на поступление в бакалавриат в ИТМО"
+          },
+          {
+            "number": 3,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 4,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 5,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 6,
+            "url": "https://abit.itmo.ru/faq",
+            "title": "Популярные вопросы о ИТМО"
+          },
+          {
+            "number": 7,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 8,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила подачи документов на бакалавриат - правила приема ИТМО"
+          },
+          {
+            "number": 9,
+            "url": "https://abit.itmo.ru/faq",
+            "title": "Популярные вопросы о ИТМО"
+          }
+        ],
+        "confidence": 0.7750453416446856,
+        "version": "daf3fc3ae4f74c8c",
+        "profile": "full",
+        "timings_ms": {
+          "embedding": 35.39612499298528,
+          "retrieval": 2.561333996709436,
+          "prompt": 19.300916988868266,
+          "generation": 3628.2068339933176,
+          "queue": 0.9289169975090772,
+          "server_total": 3687.1192500111647
+        },
+        "prompt_tokens": 2184,
+        "generated_tokens": 79,
+        "truncated": false,
+        "mlx_peak_gb": 1.313151052
+      }
+    },
+    {
+      "question": "Как поступить в ИТМО в 2027 году?",
+      "status": 200,
+      "latency_s": 0.0020915839995723218,
+      "response": {
+        "request_id": "47d1e531-e24f-4421-ad18-cee1adf9fe25",
+        "action": "escalate",
+        "reason": "unsupported_campaign",
+        "answer": null,
+        "draft_answer": null,
+        "sources": [],
+        "confidence": null,
+        "version": "daf3fc3ae4f74c8c",
+        "profile": "full",
+        "timings_ms": {
+          "queue": 0.476707995403558,
+          "server_total": 0.6458330026362091
+        },
+        "prompt_tokens": 0,
+        "generated_tokens": 0,
+        "truncated": false,
+        "mlx_peak_gb": 0.0
+      }
+    },
+    {
+      "type": "invalid",
+      "status": 422
+    },
+    {
+      "type": "invalid",
+      "status": 422
+    },
+    {
+      "type": "oversize",
+      "status": 413
+    }
+  ],
+  "metrics_after": {
+    "ready": true,
+    "active": 0,
+    "waiting": 0,
+    "occupied": 0,
+    "capacity": 4,
+    "max_occupied": 1,
+    "completed_inferences": 3,
+    "completed_generations": 2,
+    "cancelled_jobs": 0,
+    "http_counts": {
+      "200": 3,
+      "422": 2,
+      "413": 1
+    },
+    "outcomes": {
+      "escalate:missing_or_invalid_citation": 1,
+      "answer:checks_passed": 1,
+      "escalate:unsupported_campaign": 1
+    },
+    "startup_s": 6.306031584012089,
+    "startup_failure": null,
+    "version": "daf3fc3ae4f74c8c",
+    "profile": "full",
+    "deadline_s": 10.0,
+    "max_tokens": 128,
+    "rss_bytes": 229179392,
+    "rss_peak_bytes": 1187414016
+  }
+}

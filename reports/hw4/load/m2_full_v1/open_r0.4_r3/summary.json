@@ -1,0 +1,123 @@
+{
+  "label": "open_r0.4",
+  "repeat": 3,
+  "requests": 20,
+  "concurrency": null,
+  "target_rps": 0.4,
+  "duration_s": 54.60090720799053,
+  "completed_http_rps": 0.36629428012641363,
+  "observed_arrival_rps": 0.3999832522803505,
+  "http_200_rps": 0.09157357003160341,
+  "completed_generation_rps": 0.03662942801264136,
+  "status_counts": {
+    "200": 5,
+    "429": 4,
+    "504": 11
+  },
+  "actions": {
+    "escalate": 20
+  },
+  "reasons": {
+    "generation_truncated": 2,
+    "queue_full": 4,
+    "deadline_exceeded": 11,
+    "unsupported_campaign": 1,
+    "outside_bachelor_scope": 1,
+    "personal_data_or_case": 1
+  },
+  "generation_count": 2,
+  "generated_latency_ms": {
+    "p50": 7151.080666488269,
+    "p95": 7198.571154125966,
+    "p99": 7202.7925308048725
+  },
+  "all_latency_ms": {
+    "p50": 10002.397999996901,
+    "p95": 10005.633320486231,
+    "p99": 10006.588830484834
+  },
+  "rejected_latency_ms": {
+    "p50": 10003.05412497255,
+    "p95": 10005.947632985772,
+    "p99": 10006.651692984742
+  },
+  "max_launch_delay_ms": 2.3139999830164015,
+  "health_latency_ms": {
+    "p50": 3.4565000096336007,
+    "p95": 5.877027298265596,
+    "p99": 17.328702662489363
+  },
+  "health_errors": 0,
+  "rss_peak_bytes": 1187414016,
+  "max_observed_waiting": 3,
+  "before": {
+    "ready": true,
+    "active": 0,
+    "waiting": 0,
+    "occupied": 0,
+    "capacity": 4,
+    "max_occupied": 4,
+    "completed_inferences": 376,
+    "completed_generations": 299,
+    "cancelled_jobs": 28,
+    "http_counts": {
+      "200": 376,
+      "422": 2,
+      "413": 1,
+      "429": 142,
+      "504": 28
+    },
+    "outcomes": {
+      "escalate:missing_or_invalid_citation": 209,
+      "answer:checks_passed": 19,
+      "escalate:unsupported_campaign": 22,
+      "escalate:generation_truncated": 71,
+      "escalate:personal_data_or_case": 18,
+      "escalate:human_or_action_requested": 19,
+      "escalate:outside_bachelor_scope": 18
+    },
+    "startup_s": 6.306031584012089,
+    "startup_failure": null,
+    "version": "daf3fc3ae4f74c8c",
+    "profile": "full",
+    "deadline_s": 10.0,
+    "max_tokens": 128,
+    "rss_bytes": 220364800,
+    "rss_peak_bytes": 1187414016
+  },
+  "after": {
+    "ready": true,
+    "active": 0,
+    "waiting": 0,
+    "occupied": 0,
+    "capacity": 4,
+    "max_occupied": 4,
+    "completed_inferences": 381,
+    "completed_generations": 301,
+    "cancelled_jobs": 39,
+    "http_counts": {
+      "200": 381,
+      "422": 2,
+      "413": 1,
+      "429": 146,
+      "504": 39
+    },
+    "outcomes": {
+      "escalate:missing_or_invalid_citation": 209,
+      "answer:checks_passed": 19,
+      "escalate:unsupported_campaign": 23,
+      "escalate:generation_truncated": 73,
+      "escalate:personal_data_or_case": 19,
+      "escalate:human_or_action_requested": 19,
+      "escalate:outside_bachelor_scope": 19
+    },
+    "startup_s": 6.306031584012089,
+    "startup_failure": null,
+    "version": "daf3fc3ae4f74c8c",
+    "profile": "full",
+    "deadline_s": 10.0,
+    "max_tokens": 128,
+    "rss_bytes": 213467136,
+    "rss_peak_bytes": 1187414016
+  }
+}

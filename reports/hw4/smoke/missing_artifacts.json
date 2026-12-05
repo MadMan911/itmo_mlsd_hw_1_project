@@ -1,0 +1,25 @@
+{
+  "/health/live": {
+    "status": 200,
+    "body": {
+      "status": "alive"
+    }
+  },
+  "/health/ready": {
+    "status": 503,
+    "body": {
+      "ready": false,
+      "failure": "FileNotFoundError",
+      "version": null,
+      "profile": "demo"
+    }
+  },
+  "/v1/ask": {
+    "status": 503,
+    "body": {
+      "request_id": "e7a4de17-f133-4549-8704-fd3390cec2af",
+      "action": "escalate",
+      "reason": "not_ready"
+    }
+  }
+}

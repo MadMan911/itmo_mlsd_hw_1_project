@@ -1,0 +1,209 @@
+{
+  "run_id": "m2_full_v1",
+  "requests": 660,
+  "points": 21,
+  "repeats_per_profile": 3,
+  "profiles": [
+    {
+      "label": "closed_c1",
+      "repeats": 3,
+      "n": 120,
+      "generation_count": 96,
+      "status_counts": {
+        "200": 120
+      },
+      "action_counts": {
+        "escalate": 114,
+        "answer": 6
+      },
+      "generated_p50_ms": 4382.413771018037,
+      "generated_p95_ms": 6423.109135248524,
+      "generated_p99_ms": 6636.623164608317,
+      "error_p95_ms": null,
+      "non_200_fraction": 0.0,
+      "generation_rps_mean": 0.22514828409888663,
+      "generation_rps_sd": 0.03949873293043762,
+      "http_rps_mean": 0.28143535512360834,
+      "observed_arrival_rps_mean": 0.2832323090644178,
+      "health_p95_ms": 4.702667015953921,
+      "health_errors": 0,
+      "rss_peak_bytes": 1187414016,
+      "max_waiting": 0
+    },
+    {
+      "label": "closed_c2",
+      "repeats": 3,
+      "n": 120,
+      "generation_count": 91,
+      "status_counts": {
+        "200": 115,
+        "504": 5
+      },
+      "action_counts": {
+        "escalate": 115,
+        "answer": 5
+      },
+      "generated_p50_ms": 7354.905333020724,
+      "generated_p95_ms": 9112.673562500277,
+      "generated_p99_ms": 9965.711862791795,
+      "error_p95_ms": 10004.63246718864,
+      "non_200_fraction": 0.041666666666666664,
+      "generation_rps_mean": 0.2370252551136284,
+      "generation_rps_sd": 0.022798333355017124,
+      "http_rps_mean": 0.3120868375008646,
+      "observed_arrival_rps_mean": 0.3257478204363165,
+      "health_p95_ms": 4.903889897104813,
+      "health_errors": 0,
+      "rss_peak_bytes": 1187414016,
+      "max_waiting": 1
+    },
+    {
+      "label": "closed_c4",
+      "repeats": 3,
+      "n": 120,
+      "generation_count": 7,
+      "status_counts": {
+        "200": 11,
+        "504": 10,
+        "429": 99
+      },
+      "action_counts": {
+        "escalate": 119,
+        "answer": 1
+      },
+      "generated_p50_ms": 7174.207750009373,
+      "generated_p95_ms": 9579.326503790799,
+      "generated_p99_ms": 9752.87653354404,
+      "error_p95_ms": 10007.594175008126,
+      "non_200_fraction": 0.9083333333333333,
+      "generation_rps_mean": 0.13711407481360197,
+      "generation_rps_sd": 0.06064284200330363,
+      "http_rps_mean": 2.425083277248059,
+      "observed_arrival_rps_mean": 3.878498435946318,
+      "health_p95_ms": 5.25687469926197,
+      "health_errors": 0,
+      "rss_peak_bytes": 1187414016,
+      "max_waiting": 3
+    },
+    {
+      "label": "closed_c8",
+      "repeats": 3,
+      "n": 120,
+      "generation_count": 6,
+      "status_counts": {
+        "200": 8,
+        "429": 106,
+        "504": 6
+      },
+      "action_counts": {
+        "escalate": 120
+      },
+      "generated_p50_ms": 5920.060208503855,
+      "generated_p95_ms": 9371.625104249688,
+      "generated_p99_ms": 9752.948720852146,
+      "error_p95_ms": 4510.297029506069,
+      "non_200_fraction": 0.9333333333333333,
+      "generation_rps_mean": 0.19976744079369047,
+      "generation_rps_sd": 2.445182679114674e-05,
+      "http_rps_mean": 3.9953488158738097,
+      "observed_arrival_rps_mean": 1095.006405545749,
+      "health_p95_ms": 5.517173565749544,
+      "health_errors": 0,
+      "rss_peak_bytes": 1187414016,
+      "max_waiting": 3
+    },
+    {
+      "label": "open_r0.1",
+      "repeats": 3,
+      "n": 60,
+      "generation_count": 48,
+      "status_counts": {
+        "200": 60
+      },
+      "action_counts": {
+        "escalate": 57,
+        "answer": 3
+      },
+      "generated_p50_ms": 3685.049916501157,
+      "generated_p95_ms": 4905.433416996675,
+      "generated_p99_ms": 5000.592132986058,
+      "error_p95_ms": null,
+      "non_200_fraction": 0.0,
+      "generation_rps_mean": 0.08235421302201569,
+      "generation_rps_sd": 0.00022725659544817932,
+      "http_rps_mean": 0.1029427662775196,
+      "observed_arrival_rps_mean": 0.09999927602243554,
+      "health_p95_ms": 5.86868914833758,
+      "health_errors": 0,
+      "rss_peak_bytes": 1187414016,
+      "max_waiting": 0
+    },
+    {
+      "label": "open_r0.2",
+      "repeats": 3,
+      "n": 60,
+      "generation_count": 44,
+      "status_counts": {
+        "200": 56,
+        "504": 4
+      },
+      "action_counts": {
+        "escalate": 57,
+        "answer": 3
+      },
+      "generated_p50_ms": 3958.1806664937176,
+      "generated_p95_ms": 7228.1515079477695,
+      "generated_p99_ms": 9303.5040625697,
+      "error_p95_ms": 10004.686915162893,
+      "non_200_fraction": 0.06666666666666667,
+      "generation_rps_mean": 0.1477731727851608,
+      "generation_rps_sd": 0.023583112077742777,
+      "http_rps_mean": 0.2014602148680377,
+      "observed_arrival_rps_mean": 0.1999957308029686,
+      "health_p95_ms": 5.678488037665374,
+      "health_errors": 0,
+      "rss_peak_bytes": 1187414016,
+      "max_waiting": 1
+    },
+    {
+      "label": "open_r0.4",
+      "repeats": 3,
+      "n": 60,
+      "generation_count": 19,
+      "status_counts": {
+        "200": 28,
+        "429": 8,
+        "504": 24
+      },
+      "action_counts": {
+        "escalate": 59,
+        "answer": 1
+      },
+      "generated_p50_ms": 7203.847874974599,
+      "generated_p95_ms": 9266.084033300283,
+      "generated_p99_ms": 9767.851373064914,
+      "error_p95_ms": 10006.359887339931,
+      "non_200_fraction": 0.5333333333333333,
+      "generation_rps_mean": 0.11365083246435909,
+      "generation_rps_sd": 0.0820743041975008,
+      "http_rps_mean": 0.35923291903604254,
+      "observed_arrival_rps_mean": 0.39999094601659585,
+      "health_p95_ms": 5.2105835056863725,
+      "health_errors": 0,
+      "rss_peak_bytes": 1187414016,
+      "max_waiting": 3
+    }
+  ],
+  "overall_status_counts": {
+    "200": 398,
+    "504": 49,
+    "429": 213
+  },
+  "completed_generations": 311,
+  "health_samples": 3851,
+  "health_errors": 0,
+  "max_rss_peak_bytes": 1187414016,
+  "mlx_peak_gb": 1.313281976,
+  "method": "pooled request quantiles; throughput mean/SD across temporal repeats",
+  "limits": "same host, synthetic mix, small N; no quality/availability or 50 RPS claim"
+}

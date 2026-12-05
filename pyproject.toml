@@ -30,6 +30,15 @@ ml = [
     "mlx-lm>=0.32.2; sys_platform == 'darwin'",
     "sentence-transformers>=6.3.0",
 ]
+serving = [
+    "beautifulsoup4>=4.15.0",
+    "fastapi>=0.165.2",
+    "httpx>=0.28.1",
+    "numpy>=2.4.6",
+    "psutil>=7.2.2",
+    "rank-bm25>=0.2.2",
+    "uvicorn>=0.55.0",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -68,6 +77,11 @@ indent-style = "space"
 [tool.mypy]
 python_version = "3.11"
 strict = true
+
+[[tool.mypy.overrides]]
+module = ["torch", "sentence_transformers", "mlx", "mlx.*", "mlx_lm", "mlx_lm.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

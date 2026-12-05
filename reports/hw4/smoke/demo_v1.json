@@ -1,0 +1,219 @@
+{
+  "ready": {
+    "ready": true,
+    "failure": null,
+    "version": "f610377cc346c585",
+    "profile": "demo"
+  },
+  "checks": [
+    {
+      "question": "Какой язык используют на внутренних экзаменах университета?",
+      "status": 200,
+      "latency_s": 1.9698195410019252,
+      "response": {
+        "request_id": "5dfc5351-b4ec-4a3d-8e12-e7ee725e025f",
+        "action": "escalate",
+        "reason": "demo_not_calibrated",
+        "answer": null,
+        "draft_answer": "На внутренних экзаменах университета используют русский язык.",
+        "sources": [
+          {
+            "number": 1,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 2,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 3,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 4,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 5,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 6,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 7,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 8,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 9,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 10,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          }
+        ],
+        "confidence": 0.7548929217992008,
+        "version": "f610377cc346c585",
+        "profile": "demo",
+        "timings_ms": {
+          "embedding": 246.75329198362306,
+          "retrieval": 4.176916991127655,
+          "prompt": 9.349333005957305,
+          "generation": 1666.9224160141312,
+          "queue": 4.505082994000986,
+          "server_total": 1965.4822910088114
+        },
+        "prompt_tokens": 1069,
+        "generated_tokens": 17,
+        "truncated": false,
+        "mlx_peak_gb": 1.313144192
+      }
+    },
+    {
+      "question": "Есть ли резервный день экзамена при пропуске по болезни?",
+      "status": 200,
+      "latency_s": 2.4319442079868168,
+      "response": {
+        "request_id": "6b2add5f-b55a-42dd-96ee-be5b6a77155a",
+        "action": "escalate",
+        "reason": "demo_not_calibrated",
+        "answer": null,
+        "draft_answer": "[1] Правила приема ИТМО, бакалавриат, снимок 2026\nЛица, не прошедшие внутреннее вступительное испытание по уважительной причине (болезнь или иные обстоятельства, подтвержденные документально), допускаются к его сдаче в другой группе или в резервный день.",
+        "sources": [
+          {
+            "number": 1,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 2,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 3,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 4,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 5,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 6,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 7,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 8,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 9,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          },
+          {
+            "number": 10,
+            "url": "https://abit.itmo.ru/page/66",
+            "title": "Правила приема ИТМО, бакалавриат, снимок 2026"
+          }
+        ],
+        "confidence": 0.706787683506902,
+        "version": "f610377cc346c585",
+        "profile": "demo",
+        "timings_ms": {
+          "embedding": 16.028082987759262,
+          "retrieval": 0.3727080184035003,
+          "prompt": 10.338166990550235,
+          "generation": 2402.6562079961877,
+          "queue": 0.29858300695195794,
+          "server_total": 2430.59491601889
+        },
+        "prompt_tokens": 1019,
+        "generated_tokens": 96,
+        "truncated": false,
+        "mlx_peak_gb": 1.313144192
+      }
+    }
+  ],
+  "description": "Real E5+Qwen on public 24-excerpt corpus; no historical raw snapshot read",
+  "unicode_budget": {
+    "input_characters": 1500,
+    "utf8_bytes": 6000,
+    "status": 200,
+    "response": {
+      "request_id": "97b0ca34-d3df-40c5-842c-6f3a7657653d",
+      "action": "escalate",
+      "reason": "input_token_budget_exceeded",
+      "answer": null,
+      "draft_answer": null,
+      "sources": [],
+      "confidence": null,
+      "version": "f610377cc346c585",
+      "profile": "demo",
+      "timings_ms": {
+        "queue": 1.190542010590434,
+        "server_total": 3.5591250052675605
+      },
+      "prompt_tokens": 0,
+      "generated_tokens": 0,
+      "truncated": false,
+      "mlx_peak_gb": 0.0
+    }
+  },
+  "metrics": {
+    "ready": true,
+    "active": 0,
+    "waiting": 0,
+    "occupied": 0,
+    "capacity": 4,
+    "max_occupied": 1,
+    "completed_inferences": 3,
+    "completed_generations": 2,
+    "cancelled_jobs": 0,
+    "http_counts": {
+      "200": 3
+    },
+    "outcomes": {
+      "escalate:demo_not_calibrated": 2,
+      "escalate:input_token_budget_exceeded": 1
+    },
+    "startup_s": 6.793769042007625,
+    "startup_failure": null,
+    "version": "f610377cc346c585",
+    "profile": "demo",
+    "deadline_s": 10.0,
+    "max_tokens": 128,
+    "rss_bytes": 252919808,
+    "rss_peak_bytes": 1448378368
+  }
+}
